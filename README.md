@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Naol%20Melaku%20Ayana&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Explorer&descSize=18&descAlignY=57" width="100%" alt="Naol Melaku Ayana - Full-Stack Developer and AI/ML Explorer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Naol%20Melaku%20Ayana&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20Student&descSize=18&descAlignY=57" width="100%" alt="Naol Melaku Ayana - Software Engineering Student"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI%2FML+Explorer;Android+Learner;Learn+%E2%86%92+Build+%E2%86%92+Debug+%E2%86%92+Improve" alt="Full-Stack Developer, AI/ML Explorer, Android Learner"/>
 
 <a href="https://www.linkedin.com/in/naol-melaku-ayana/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://t.me/Snowkernel"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
@@ -8,17 +10,22 @@
 
 </div>
 
-## About Me
+## 👨‍💻 About Me
 
-Software Engineering student at **Jimma University Institute of Technology**, building practical web applications for academic, personal and real business use. Currently deepening my skills in **full-stack development, AI/ML and Android**.
+```yaml
+name: Naol Melaku Ayana
+education: Software Engineering, Jimma University Institute of Technology
+builds: Web apps for real businesses, communities and events
+exploring: [ Full-Stack, AI/ML, Android ]
+```
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,js,java,kotlin,cpp,php,html,css" alt="Python, JavaScript, Java, Kotlin, C++, PHP, HTML, CSS"/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,kotlin,php,html,css" alt="JavaScript, TypeScript, Python, Java, Kotlin, PHP, HTML, CSS"/>
 
 **Frontend**
 
@@ -26,46 +33,90 @@ Software Engineering student at **Jimma University Institute of Technology**, bu
 
 **Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,mongodb,postgres,mysql,sqlite,supabase" alt="Node.js, Express, Django, FastAPI, MongoDB, PostgreSQL, MySQL, SQLite, Supabase"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,mongodb,postgres,mysql,sqlite,supabase" alt="Node.js, Express, Django, MongoDB, PostgreSQL, MySQL, SQLite, Supabase"/>
 
 **AI & Machine Learning**
 
 <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" alt="TensorFlow, scikit-learn"/>
 
-`Pandas` `NumPy` `XGBoost` `Keras` `MLflow` `Streamlit`
+`Pandas` `NumPy` `Keras` `MLflow` `Google Gemini`
 
-**Tools & Platforms**
+**Tools & Deployment**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,bash,powershell,vscode,androidstudio" alt="Git, GitHub, Docker, Linux, Ubuntu, Bash, PowerShell, VS Code, Android Studio"/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,linux,bash,vscode,androidstudio" alt="Git, GitHub, Docker, Vercel, Linux, Bash, VS Code, Android Studio"/>
+
+`Render` `Cloudinary` `MongoDB Atlas`
 
 </div>
 
-## Core Skills
+## ⚡ Core Skills
 
-| Area | What I work with |
-|---|---|
-| **Web Development** | REST APIs, JWT authentication, role-based access, Progressive Web Apps |
-| **Data & ML** | Data preparation, regression, classification, tree-based models, CNNs, LSTMs, NLP, model evaluation |
-| **Android** | Activities, XML layouts, emulators, Gradle debugging *(learning)* |
-| **Workflow** | Branching, pull requests, conflict resolution, semantic versioning, cloud deployment |
-| **AI-Assisted Development** | Claude Code, Codex CLI, OpenCode, CodeRabbit, DeepSeek, with code tested and verified by me |
+<details open>
+<summary><b>🌐 Web Development</b></summary>
+<br>
 
-## Projects
+REST APIs · JWT authentication · Role-based access · Progressive Web Apps · Multilingual interfaces · QR code workflows
 
-| Project | Focus |
-|---|---|
-| [**Fitraker**](https://github.com/DevNaolAyana/fitraker) | Fitness and nutrition tracking |
-| **Sosi Kids** | Retail management for a local business |
-| **Becho Bore PRMS** | Public records management |
-| **Productivity Calendar** | Tasks and scheduling |
+</details>
 
-**Also built:** QR Event Access System · JU Forum · SchoolRegistration · grocery-store-demo · fuse-ai201-labs
+<details>
+<summary><b>🗄️ Backend & Cloud</b></summary>
+<br>
 
-## Certifications
+Express APIs · Supabase (Auth, Row Level Security, Edge Functions) · Serverless functions · File uploads · Deployment on Vercel and Render
 
-**Cisco Networking Academy:** HTML Essentials · JavaScript Essentials 1 · Linux Unhatched
+</details>
 
-## GitHub Activity
+<details>
+<summary><b>🤖 Data & Machine Learning</b></summary>
+<br>
+
+Regression · Classification · Decision trees and random forests · Neural networks · Model evaluation · Experiment tracking with MLflow · Gemini-assisted document workflows
+
+</details>
+
+<details>
+<summary><b>📱 Android (learning)</b></summary>
+<br>
+
+Java and Kotlin · Activities · XML layouts · Gradle
+
+</details>
+
+<details>
+<summary><b>🔧 Workflow & AI-Assisted Development</b></summary>
+<br>
+
+Branching · Pull requests · Conflict resolution · Semantic versioning
+
+Claude Code · Codex CLI · OpenCode · CodeRabbit · DeepSeek, with code tested and verified by me
+
+</details>
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/DevNaolAyana/transly"><img src="https://github-stats-extended.vercel.app/api/pin/?username=DevNaolAyana&repo=transly&theme=tokyonight&hide_border=true" alt="Transly repository"/></a>
+<a href="https://github.com/DevNaolAyana/fitracker"><img src="https://github-stats-extended.vercel.app/api/pin/?username=DevNaolAyana&repo=fitracker&theme=tokyonight&hide_border=true" alt="Fitracker repository"/></a>
+
+</div>
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[Transly](https://transly-web.vercel.app)** | Document translation, review and QR verification platform | React, TypeScript, Supabase, Gemini |
+| **[Fitracker](https://fitracker-beta.vercel.app)** | Fitness and nutrition tracker with Ethiopian calendar | MERN, PWA |
+| **Sosi Kids** | Inventory, sales and credit management for a local shop | React, Supabase, PWA |
+| **Becho Bore PRMS** | Public records management for a kebele | MERN, Cloudinary |
+| **Event Access QR** | Wedding entrance validation in three languages | React, Express, MongoDB |
+
+**More:** [Productivity Calendar](https://github.com/DevNaolAyana/calendar-app) · [Machine Learning coursework](https://github.com/DevNaolAyana/Machine-Learning-SEng4091) · [AI labs](https://github.com/DevNaolAyana/fuse-ai201-labs) · [Android labs](https://github.com/DevNaolAyana/ju-mobile-app-dev)
+
+## 🎓 Certifications
+
+<img src="https://img.shields.io/badge/Cisco-HTML_Essentials-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco HTML Essentials"/> <img src="https://img.shields.io/badge/Cisco-JavaScript_Essentials_1-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco JavaScript Essentials 1"/> <img src="https://img.shields.io/badge/Cisco-Linux_Unhatched-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Linux Unhatched"/>
+
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -73,6 +124,13 @@ Software Engineering student at **Jimma University Institute of Technology**, bu
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DevNaolAyana&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=DevNaolAyana&theme=tokyonight&hide_border=true" height="170" alt="Contribution streak"/>
+
+</div>
+
+> [!TIP]
+> Open to learning, collaborating and building useful software. Feel free to reach out!
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=100&section=footer" width="100%" alt=""/>
 
